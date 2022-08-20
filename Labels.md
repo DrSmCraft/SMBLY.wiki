@@ -1,1 +1,33 @@
 # Labels
+## Introduction
+Labels are the main mechanism in SMBLY that allows for jumping to different parts of the code, flow control and looping. 
+Labels can be created in any part of the code with the ```LBL``` command. After it is created, commands can be used to jump to the position in the file where the label was created.
+
+For example, here is a label named "start" that was declared with the ```LBL``` command.
+
+```LBL :start```
+
+## Label constraints
+A label must consist of a leading colon ( : ) followed by a series of alpha-numeric characters.
+For example, the following are valid labels:
+
+✅ ```:start```
+
+✅ ```:loop5```
+
+✅ ```:ENDing```
+
+
+On the other hand, the following are not valid labels:
+
+❌ ```main``` because it is not led by a colon
+
+❌ ```:main-one``` because it contains the minus character ( - ). Only alpha-numeric characters are allowed.
+
+
+## Utilization
+Labels are utilized in commands that will jump between parts of the code. Such commands are:
+
+* ```GOTO```
+* ```GEQ```
+* ```GNQ```
