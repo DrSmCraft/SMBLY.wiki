@@ -147,3 +147,182 @@ If the second operand is zero, then a modulo by zero case is encountered. The ex
 
 
 
+---
+## EQ
+#### Name
+Equality
+
+#### Syntax
+Destination register and two operands. The operands can be immediates or other registers.
+
+* ```EQ out-Register, operand-Immediate, operand-Immediate``` Compare both immediate operands together and store the result in the out register.
+* ```EQ out-Register, operand-Immediate, operand-Register``` Compare the immediate operand and the value in the register and store the result in the out register.
+* ```EQ out-Register, operand-Register, operand-Immediate``` Compare the immediate operand and the value in the register and store the result in the out register.
+* ```EQ out-Register, operand-Register, operand-Register``` Compare the values in the both register operands and store the result in the out register.
+
+
+#### Description
+Compare both operands to each other. If they are equal, then store a one in the output register. Otherwise, store a zero in the output register.
+
+### Examples
+* ```EQ $1, 10, 20```
+* ```EQ $2, 10, $1```
+* ```EQ $2, $1, 10```
+* ```EQ $3, $1, $2```
+* ```EQ $3, $2, $2```
+
+
+
+---
+## NEQ
+#### Name
+No Equality
+
+#### Syntax
+Destination register and two operands. The operands can be immediates or other registers.
+
+* ```NEQ out-Register, operand-Immediate, operand-Immediate``` Compare both immediate operands together and store the result in the out register.
+* ```NEQ out-Register, operand-Immediate, operand-Register``` Compare the immediate operand and the value in the register and store the result in the out register.
+* ```NEQ out-Register, operand-Register, operand-Immediate``` Compare the immediate operand and the value in the register and store the result in the out register.
+* ```NEQ out-Register, operand-Register, operand-Register``` Compare the values in the both register operands and store the result in the out register.
+
+
+#### Description
+Compare both operands to each other. If they are not equal, then store a one in the output register. Otherwise, store a zero in the output register.
+
+### Examples
+* ```NEQ $1, 10, 20```
+* ```NEQ $2, 10, $1```
+* ```NEQ $2, $1, 10```
+* ```NEQ $3, $1, $2```
+* ```NEQ $3, $2, $2```
+
+
+---
+## GT
+#### Name
+Greater Than
+
+#### Syntax
+Destination register and two operands. The operands can be immediates or other registers.
+
+* ```GT out-Register, operand-Immediate, operand-Immediate``` Compare both immediate operands together and store the result in the out register.
+* ```GT out-Register, operand-Immediate, operand-Register``` Compare the immediate operand and the value in the register and store the result in the out register.
+* ```GT out-Register, operand-Register, operand-Immediate``` Compare the immediate operand and the value in the register and store the result in the out register.
+* ```GT out-Register, operand-Register, operand-Register``` Compare the values in the both register operands and store the result in the out register.
+
+
+#### Description
+Compare both operands to each other. If the first operand is greater than the second, store a one in the output register. Otherwise, store a zero in the output register.
+
+### Examples
+* ```GT $1, 10, 20```
+* ```GT $2, 10, $1```
+* ```GT $2, $1, 10```
+* ```GT $3, $1, $2```
+* ```GT $3, $2, $2```
+
+
+---
+## GTE
+#### Name
+Greater Than or Equal
+
+#### Syntax
+Destination register and two operands. The operands can be immediates or other registers.
+
+* ```GTE out-Register, operand-Immediate, operand-Immediate``` Compare both immediate operands together and store the result in the out register.
+* ```GTE out-Register, operand-Immediate, operand-Register``` Compare the immediate operand and the value in the register and store the result in the out register.
+* ```GTE out-Register, operand-Register, operand-Immediate``` Compare the immediate operand and the value in the register and store the result in the out register.
+* ```GTE out-Register, operand-Register, operand-Register``` Compare the values in the both register operands and store the result in the out register.
+
+
+#### Description
+Compare both operands to each other. If the first operand is greater or equal to the second, store a one in the output register. Otherwise, store a zero in the output register.
+
+### Examples
+* ```GTE $1, 10, 20```
+* ```GTE $2, 10, $1```
+* ```GTE $2, $1, 10```
+* ```GTE $3, $1, $2```
+* ```GTE $3, $2, $2```
+
+
+---
+## LT
+#### Name
+Less Than
+
+#### Syntax
+Destination register and two operands. The operands can be immediates or other registers.
+
+* ```LT out-Register, operand-Immediate, operand-Immediate``` Compare both immediate operands together and store the result in the out register.
+* ```LT out-Register, operand-Immediate, operand-Register``` Compare the immediate operand and the value in the register and store the result in the out register.
+* ```LT out-Register, operand-Register, operand-Immediate``` Compare the immediate operand and the value in the register and store the result in the out register.
+* ```LT out-Register, operand-Register, operand-Register``` Compare the values in the both register operands and store the result in the out register.
+
+
+#### Description
+Compare both operands to each other. If the first operand is less than the second, store a one in the output register. Otherwise, store a zero in the output register.
+
+### Examples
+* ```LT $1, 10, 20```
+* ```LT $2, 10, $1```
+* ```LT $2, $1, 10```
+* ```LT $3, $1, $2```
+* ```LT $3, $2, $2```
+
+
+---
+## LTE
+#### Name
+Less Than or Equal
+
+#### Syntax
+Destination register and two operands. The operands can be immediates or other registers.
+
+* ```LTE out-Register, operand-Immediate, operand-Immediate``` Compare both immediate operands together and store the result in the out register.
+* ```LTE out-Register, operand-Immediate, operand-Register``` Compare the immediate operand and the value in the register and store the result in the out register.
+* ```LTE out-Register, operand-Register, operand-Immediate``` Compare the immediate operand and the value in the register and store the result in the out register.
+* ```LTE out-Register, operand-Register, operand-Register``` Compare the values in the both register operands and store the result in the out register.
+
+
+#### Description
+Compare both operands to each other. If the first operand is less than or equal to the second, store a one in the output register. Otherwise, store a zero in the output register.
+
+### Examples
+* ```LTE $1, 10, 20```
+* ```LTE $2, 10, $1```
+* ```LTE $2, $1, 10```
+* ```LTE $3, $1, $2```
+* ```LTE $3, $2, $2```
+
+
+---
+---
+---
+## AND
+#### Name
+Bitwise And
+
+#### Syntax
+Destination register and two operands. The operands can be immediates or other registers.
+
+* ```LT out-Register, operand-Immediate, operand-Immediate``` Compare both immediate operands together and store the result in the out register.
+* ```LT out-Register, operand-Immediate, operand-Register``` Compare the immediate operand and the value in the register and store the result in the out register.
+* ```LT out-Register, operand-Register, operand-Immediate``` Compare the immediate operand and the value in the register and store the result in the out register.
+* ```LT out-Register, operand-Register, operand-Register``` Compare the values in the both register operands and store the result in the out register.
+
+
+#### Description
+Compare both operands to each other. If the first operand is less than the second, store a one in the output register. Otherwise, store a zero in the output register.
+
+### Examples
+* ```LT $1, 10, 20```
+* ```LT $2, 10, $1```
+* ```LT $2, $1, 10```
+* ```LT $3, $1, $2```
+* ```LT $3, $2, $2```
+
+
+
