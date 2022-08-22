@@ -25,7 +25,7 @@ On the other hand, the following are not valid labels:
 ❌ ```:main-one``` because it contains the minus character ( - ). Only alpha-numeric characters are allowed.
 
 
-ALl labels must be unique. A label with the same name as a previously created label cannot be created. Labels are case-sensitive. Ie. ```.greeting``` is not the same as ```.Greeting```. Whitespaces, punctuation and other non-alphanumeric characters are not allowed.
+All labels must be unique. A label with the same name as a previously created label cannot be created. Labels are case-sensitive. Ie. ```.greeting``` is not the same as ```.Greeting```. Whitespaces, punctuation and other non-alphanumeric characters are not allowed.
 
 ## Utilization
 Labels are utilized in commands that will jump between parts of the code. Such commands are:
