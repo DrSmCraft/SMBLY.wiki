@@ -539,7 +539,7 @@ A single  operand. It could be a register or a directive.
 * ```PRINT operand-Directive``` Print the value of a declared directive.
 
 #### Description
-Print the value of the given operand without a newline at the end. If a newline is desired, use [PRINTLN]().
+Print the value of the given operand without a newline at the end. If a newline is desired, use [PRINTLN](https://github.com/DrSmCraft/SMBLY/wiki/Command-Syntax-Specifications#println).
 ### Examples
 * ```PRINT $1```
 * ```PRINT .greeting```
@@ -557,7 +557,7 @@ A single  operand. It could be a register or a directive.
 * ```PRINT operand-Directive``` Print the value of a declared directive.
 
 #### Description
-Print the value of the given operand with a newline at the end. If a newline is not desired, use [PRINT]().
+Print the value of the given operand with a newline at the end. If a newline is not desired, use [PRINT](https://github.com/DrSmCraft/SMBLY/wiki/Command-Syntax-Specifications#print).
 ### Examples
 * ```PRINT $1```
 * ```PRINT .greeting```
@@ -606,10 +606,10 @@ Declare
 #### Syntax
 Destination register.
 
-* ```DECLARE name-Directive, value-String``` 
+* ```DECLARE name-Directive, value-String``` Create a directive with the specified name and a string value.
 
 #### Description
-Declare a new directive with a name and a value.
+Declare a new directive with a name and a value. The name must be a period ( . ) followed by a sequence of alphanumeric characters. The value is a string literal. Any character is allowed within the double quotes ( " ) except for double quotes. [Learn more](https://github.com/DrSmCraft/SMBLY/wiki/Directives).
 
 ### Examples
 * ```DECLARE .greeting, "Hello, World!"```
