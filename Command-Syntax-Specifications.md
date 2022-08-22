@@ -453,3 +453,164 @@ Shift the bits of the first operand to the right, by the second operand amount a
 
 
 
+System operations
+---
+## LBL
+#### Name
+Label
+
+#### Syntax
+The name of the label
+
+* ```LBL name-Label``` Create a label with a specific name.
+
+
+#### Description
+Create a label with a specific name in the code. The name of the label must be a colon ( : ) followed by a sequence of alphanumeric characters. Whitespaces, punctuation and other non-alphanumeric characters are not allowed. ALl label names must be unique. A label that has the same name as another is not allowed. [Learn more](https://github.com/DrSmCraft/SMBLY/wiki/Labels).
+
+### Examples
+* ```LBL :loop```
+* ```LBL :start```
+* ```LBL :UserInput```
+
+---
+## JUMP
+#### Name
+Jump
+#### Syntax
+The name of the label to jump to.
+
+* ```JUMP name-Label``` Jump to the point where the label operand is.
+
+
+#### Description
+Jump to a point in the code where the label with a specific name has been created.
+
+### Examples
+* ```JUMP :loop```
+* ```JUMP :start```
+* ```JUMP :UserInput```
+
+
+---
+## JEQ
+#### Name
+Jump on Equality
+#### Syntax
+First register operand, second register/immediate operand and a label. (**NOTE:** The first operand must be a register)
+
+* ```JEQ operand-Register, operand-Register, name-Label ``` Jump to the point where the label operand is if the two register operands are equal. Otherwise, continue to the next line.
+* ```JEQ operand-Register, operand-Immediate, name-Label``` Jump to the point where the label operand is if the register operand and immediate operand are equal. Otherwise, continue to the next line.
+
+#### Description
+Jump to the point where the label operand is if the two operands are equal. Otherwise, continue to the next line.
+
+### Examples
+* ```JEQ $1, 1, :loop```
+* ```JEQ $1, $5,:start```
+
+
+---
+## JNQ
+#### Name
+Jump on No Equality
+#### Syntax
+First register operand, second register/immediate operand and a label. (**NOTE:** The first operand must be a register)
+
+* ```JNQ operand-Register, operand-Register, name-Label ``` Jump to the point where the label operand is if the two register operands are not equal. Otherwise, continue to the next line.
+* ```JNQ operand-Register, operand-Immediate, name-Label``` Jump to the point where the label operand is if the register operand and immediate operand are not equal. Otherwise, continue to the next line.
+
+#### Description
+Jump to the point where the label operand is if the two operands are not equal. Otherwise, continue to the next line.
+
+### Examples
+* ```JNQ $1, 1, :loop```
+* ```JNQ $1, $5,:start```
+
+
+---
+## PRINT
+#### Name
+Print
+#### Syntax
+A single  operand. It could be a register or a directive.
+
+* ```PRINT operand-Register``` Print the value in the register operand.
+* ```PRINT operand-Directive``` Print the value of a declared directive.
+
+#### Description
+Print the value of the given operand without a newline at the end. If a newline is desired, use [PRINTLN]().
+### Examples
+* ```PRINT $1```
+* ```PRINT .greeting```
+
+
+---
+## PRINTLN
+#### Name
+Print with new line
+
+#### Syntax
+A single  operand. It could be a register or a directive.
+
+* ```PRINT operand-Register``` Print the value in the register operand.
+* ```PRINT operand-Directive``` Print the value of a declared directive.
+
+#### Description
+Print the value of the given operand with a newline at the end. If a newline is not desired, use [PRINT]().
+### Examples
+* ```PRINT $1```
+* ```PRINT .greeting```
+
+
+---
+## HALT
+#### Name
+Halt
+
+#### Syntax
+No operands needed.
+
+* ```HALT``` Stop the program execution.
+
+#### Description
+Stop the program execution.
+
+### Examples
+* ```HALT```
+
+
+---
+## INPUT
+#### Name
+Input
+
+#### Syntax
+Destination register.
+
+* ```INPUT out-Register``` Wait for user to enter an integer and store it in the out register.
+
+#### Description
+Wait for user to enter an integer and store it in the out register.
+
+### Examples
+* ```INPUT $1```
+* ```INPUT $3```
+
+
+---
+## Declare
+#### Name
+Declare 
+
+#### Syntax
+Destination register.
+
+* ```DECLARE name-Directive, value-String``` 
+
+#### Description
+Declare a new directive with a name and a value.
+
+### Examples
+* ```DECLARE .greeting, "Hello, World!"```
+* ```DECLARE .exitMessage, "The program is stopping."```
