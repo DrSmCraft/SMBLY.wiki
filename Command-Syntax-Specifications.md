@@ -1,3 +1,8 @@
+# Command Syntax Specifications
+
+Essential and Mathematical operations
+---
+
 ## SR
 #### Name
 Set Register
@@ -299,8 +304,6 @@ Compare both operands to each other. If the first operand is less than or equal 
 
 
 ---
----
----
 ## AND
 #### Name
 Bitwise And
@@ -308,21 +311,145 @@ Bitwise And
 #### Syntax
 Destination register and two operands. The operands can be immediates or other registers.
 
-* ```LT out-Register, operand-Immediate, operand-Immediate``` Compare both immediate operands together and store the result in the out register.
-* ```LT out-Register, operand-Immediate, operand-Register``` Compare the immediate operand and the value in the register and store the result in the out register.
-* ```LT out-Register, operand-Register, operand-Immediate``` Compare the immediate operand and the value in the register and store the result in the out register.
-* ```LT out-Register, operand-Register, operand-Register``` Compare the values in the both register operands and store the result in the out register.
+* ```AND out-Register, operand-Immediate, operand-Immediate``` Calculate bitwise and from the immediate operands together and store the result in the out register.
+* ```AND out-Register, operand-Immediate, operand-Register``` Calculate bitwise and from the immediate operand and the value in the register and store the result in the out register.
+* ```AND out-Register, operand-Register, operand-Immediate``` Calculate bitwise and from the immediate operand and the value in the register and store the result in the out register.
+* ```AND out-Register, operand-Register, operand-Register``` Calculate bitwise and from the values in the both register operands and store the result in the out register.
 
 
 #### Description
-Compare both operands to each other. If the first operand is less than the second, store a one in the output register. Otherwise, store a zero in the output register.
+Calculate bitwise and given two operands and store the result in the out register.
 
 ### Examples
-* ```LT $1, 10, 20```
-* ```LT $2, 10, $1```
-* ```LT $2, $1, 10```
-* ```LT $3, $1, $2```
-* ```LT $3, $2, $2```
+* ```AND $1, 10, 20```
+* ```AND $2, 10, $1```
+* ```AND $2, $1, 10```
+* ```AND $3, $1, $2```
+* ```AND $3, $2, $2```
+
+
+---
+## OR
+#### Name
+Bitwise Or
+
+#### Syntax
+Destination register and two operands. The operands can be immediates or other registers.
+
+* ```OR out-Register, operand-Immediate, operand-Immediate``` Calculate bitwise or from the immediate operands together and store the result in the out register.
+* ```OR out-Register, operand-Immediate, operand-Register``` Calculate bitwise or from the immediate operand and the value in the register and store the result in the out register.
+* ```OR out-Register, operand-Register, operand-Immediate``` Calculate bitwise or from the immediate operand and the value in the register and store the result in the out register.
+* ```OR out-Register, operand-Register, operand-Register``` Calculate bitwise or from the values in the both register operands and store the result in the out register.
+
+
+#### Description
+Calculate bitwise or given two operands and store the result in the out register.
+
+### Examples
+* ```OR $1, 10, 20```
+* ```OR $2, 10, $1```
+* ```OR $2, $1, 10```
+* ```OR $3, $1, $2```
+* ```OR $3, $2, $2```
+
+
+---
+## NOT
+#### Name
+Bitwise Not
+
+#### Syntax
+Destination register and a single operand. The operand can be an immediate or a register.
+
+* ```NOT out-Register, operand-Immediate``` Calculate bitwise not from the immediate operand and store the result in the out register.
+* ```NOT out-Register, operand-Register``` Calculate bitwise not from the immediate operand and store the result in the out register.
+
+
+#### Description
+Calculate bitwise not from the given operand and store the result in the out register.
+
+### Examples
+* ```NOT $1, 10```
+* ```NOT $2, $1```
+
+
+
+---
+## XOR
+#### Name
+Bitwise Exclusive Or
+
+#### Syntax
+Destination register and two operands. The operands can be immediates or other registers.
+
+* ```XOR out-Register, operand-Immediate, operand-Immediate``` Calculate bitwise or from the immediate operands together and store the result in the out register.
+* ```XOR out-Register, operand-Immediate, operand-Register``` Calculate bitwise or from the immediate operand and the value in the register and store the result in the out register.
+* ```XOR out-Register, operand-Register, operand-Immediate``` Calculate bitwise or from the immediate operand and the value in the register and store the result in the out register.
+* ```XOR out-Register, operand-Register, operand-Register``` Calculate bitwise exclusive or from the values in the both register operands and store the result in the out register.
+
+
+#### Description
+Calculate bitwise exclusive or given two operands and store the result in the out register.
+
+### Examples
+* ```XOR $1, 10, 20```
+* ```XOR $2, 10, $1```
+* ```XOR $2, $1, 10```
+* ```XOR $3, $1, $2```
+* ```XOR $3, $2, $2```
+
+
+
+---
+## SLL
+#### Name
+Arithmetic Left bit-shift
+
+#### Syntax
+Destination register and two operands. The operands can be immediates or other registers.
+
+* ```SLL out-Register, operand-Immediate, operand-Immediate``` Shift the bits of the first immediate operand to the left, by the second immediate operand amount arithmetically, and store the result in the out register.
+* ```SLL out-Register, operand-Immediate, operand-Register``` Shift the bits of the first immediate operand to the left, by the second register operand amount arithmetically, and store the result in the out register.
+* ```SLL out-Register, operand-Register, operand-Immediate``` Shift the bits of the first register operand to the left, by the second immediate operand amount arithmetically, and store the result in the out register.
+* ```SLL out-Register, operand-Register, operand-Register``` Shift the bits of the first register operand to the left, by the second register operand amount arithmetically, and store the result in the out register.
+
+
+#### Description
+Shift the bits of the first operand to the left, by the second operand amount arithmetically, and store the result in the out register.
+
+### Examples
+* ```SLL $1, 10, 20```
+* ```SLL $2, 10, $1```
+* ```SLL $2, $1, 10```
+* ```SLL $3, $1, $2```
+* ```SLL $3, $2, $2```
+
+
+
+---
+## SRL
+#### Name
+Arithmetic Right bit-shift
+
+#### Syntax
+Destination register and two operands. The operands can be immediates or other registers.
+
+* ```SRL out-Register, operand-Immediate, operand-Immediate``` Shift the bits of the first immediate operand to the right, by the second immediate operand amount arithmetically, and store the result in the out register.
+* ```SRL out-Register, operand-Immediate, operand-Register``` Shift the bits of the first immediate operand to the right, by the second register operand amount arithmetically, and store the result in the out register.
+* ```SRL out-Register, operand-Register, operand-Immediate``` Shift the bits of the first register operand to the right, by the second immediate operand amount arithmetically, and store the result in the out register.
+* ```SRL out-Register, operand-Register, operand-Register``` Shift the bits of the first register operand to the right, by the second register operand amount arithmetically, and store the result in the out register.
+
+
+#### Description
+Shift the bits of the first operand to the right, by the second operand amount arithmetically, and store the result in the out register.
+
+### Examples
+* ```SRL $1, 10, 20```
+* ```SRL $2, 10, $1```
+* ```SRL $2, $1, 10```
+* ```SRL $3, $1, $2```
+* ```SRL $3, $2, $2```
+
 
 
 
