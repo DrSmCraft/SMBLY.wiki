@@ -30,6 +30,6 @@ All labels must be unique. A label with the same name as a previously created la
 ## Utilization
 Labels are utilized in commands that will jump between parts of the code. Such commands are:
 
-* ```JUMP```
-* ```JEQ```
-* ```JNQ```
+* [```JUMP```](https://github.com/DrSmCraft/SMBLY/wiki/Command-Syntax-Specifications#jump)
+* [```JEQ```](https://github.com/DrSmCraft/SMBLY/wiki/Command-Syntax-Specifications#jeq)
+* [```JNQ```](https://github.com/DrSmCraft/SMBLY/wiki/Command-Syntax-Specifications#jnq)
