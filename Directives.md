@@ -21,11 +21,13 @@ Directive values can contain any character that are supported by the operating s
 Essentially, a directive value must be a sequence of characters enclosed in a pair of double quotes ( " ).
 
 For example, the following are valid directive values:
+
 ✅ ```"Hello World"``` which translates to ```Hello World```
 
 ✅ ```"It is a wonderful day!"``` which translates to ```It is a wonderful day!```
 
 On the contrary, the following are not valid directive values:
+
 ❌ ```"He said "Hello"."``` because double quotes are not allowed in directive values.
 
 
